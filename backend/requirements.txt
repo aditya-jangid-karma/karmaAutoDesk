@@ -1,0 +1,12 @@
+fastapi>=0.115
+uvicorn>=0.30
+sqlalchemy>=2.0
+pydantic>=2.7
+pydantic-settings>=2.3
+pyjwt>=2.8
+cryptography>=42
+# Only needed for real models (Claude, Grok, Ollama). The Demo model works without it.
+litellm>=1.50
+# Optional: lets tasks search the web (DuckDuckGo). Weather and link reading need nothing extra.
+ddgs>=9
+playwright

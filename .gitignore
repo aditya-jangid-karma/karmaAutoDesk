@@ -1,0 +1,21 @@
+# Secrets and data: never commit
+.env
+*.db
+*.db-shm
+*.db-wal
+*.log
+
+# Bills downloaded from portals, and browser test screenshots (private data)
+downloads/
+.playwright-mcp/
+*.pdf
+
+# Local tools
+.claude/
+.vscode/
+
+# Built or installed
+__pycache__/
+.venv/
+node_modules/
+dist/
